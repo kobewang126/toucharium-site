@@ -42,5 +42,20 @@
       }
     });
   });
+  document.querySelectorAll('.promo-video-player').forEach(player => {
+    const video = player.querySelector('video');
+    const play = player.querySelector('.promo-play');
+    if (!video || !play) return;
+    play.hidden = false;
+    video.addEventListener('play', () => { play.hidden = true; });
+    play.addEventListener('click', async () => {
+      try {
+        await video.play();
+      } catch {
+        play.hidden = true;
+        video.focus();
+      }
+    });
+  });
   apply();
 })();

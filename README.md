@@ -10,7 +10,10 @@ Preview with `python3 -m http.server 8080`.
 
 Website code and the original Toucharium mark are GPL-2.0-or-later. The guest
 screenshots depict Ubuntu Touch and retain their respective third-party rights.
-The home page shows phone and desktop-window simulator captures; the support
+The home page shows phone and desktop-window simulator captures, a V3.0 feature
+preview, user-supplied running-system captures and a short demonstration video.
+Concept artwork is identified separately from running captures; videos use
+native controls with no automatic preload. The support
 page owns the usage guide for the V2.0 external-image version.
 The image preparation page owns the download, Linux setup, packaging and import
 instructions, with copyable commands and an optional Mac VM workflow.
