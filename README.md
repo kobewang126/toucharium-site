@@ -16,13 +16,13 @@ Concept artwork is identified separately from running captures; videos use
 native controls with no automatic preload. The support
 page owns the external-image usage guide, input modes, display scale and external-display controls.
 The image preparation page owns the download, Linux setup, packaging and import
-instructions, with copyable commands and an optional Mac VM workflow.
+instructions, including the import recording, copyable commands and an optional
+Mac VM workflow.
 The open-source page owns a stable directory map into the application's release
 branch; version-specific provenance stays in its historical records.
 The home and support pages own regional availability notices and the
 TestFlight download entrance. They distinguish the external-image App Store
-edition from the bundled-image TestFlight beta. The home page hosts the image-import
-recording, with native playback controls and no automatic video preload.
+edition from the bundled-image TestFlight beta. The import recording uses native playback controls with no automatic video preload.
 
 Versioned release pages own the shipped component inventories, extracted notices,
 image adaptation source and corresponding-source availability status. These
